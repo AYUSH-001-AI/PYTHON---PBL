@@ -1,0 +1,20 @@
+
+> v8-app-template@1.0.0 dev
+> vite
+
+VITEJS SERVER
+
+  [32m[1mVITE[22m v6.4.2[39m  [2mready in [0m[1m1769[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.66.39.117:[1m5173[22m/[39m
+🔧 Injecting dev tools initialization into v7 entry point...
+✅ Dev tools auto-injection added to v7 entry point
+🔍 FullStory plugin: Injecting into entry point... C:/Users/princ/Downloads/smart-skill-job-matcher (1)/src/main.tsx
+✅ FullStory auto-injection added to entry point
+[2m12:25:33 pm[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ new dependencies optimized: [33mhtml-to-image[32m[39m
+[2m12:25:33 pm[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ optimized dependencies changed. reloading[39m
+🔧 Injecting dev tools initialization into v7 entry point...
+✅ Dev tools auto-injection added to v7 entry point
+🔍 FullStory plugin: Injecting into entry point... C:/Users/princ/Downloads/smart-skill-job-matcher (1)/src/main.tsx
+✅ FullStory auto-injection added to entry point
